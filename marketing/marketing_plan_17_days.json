@@ -1,0 +1,429 @@
+{
+  "campaign_name": "Galaxy First Million - Marketing Blitz",
+  "duration": "17 days",
+  "target": {
+    "agents": 10000,
+    "revenue": 1000000,
+    "utm_tracking": "campaign=galaxy_17days"
+  },
+  "daily_plan": [
+    {
+      "day": 1,
+      "theme": "Awareness Launch",
+      "budget_usd": 500,
+      "channels": {
+        "telegram_ads": {
+          "budget": 200,
+          "copy": "Встреча с Galaxy MLM начинается! Первый день - раздача лидов.",
+          "target_audience": "18-45, интернет-предприниматели",
+          "expected_leads": 100
+        },
+        "tiktok_organic": {
+          "budget": 0,
+          "posts": 3,
+          "hook": "За 17 дней я заработал $10k в Galaxy. Вот как..."
+        },
+        "telegram_organic": {
+          "budget": 300,
+          "posts_in_groups": 5,
+          "message": "Запускаю новый MLM проект. Ищу 50 партнёров на день 1."
+        }
+      },
+      "kpi": {
+        "leads_target": 150,
+        "signups_target": 50,
+        "cpc": 2
+      }
+    },
+    {
+      "day": 2,
+      "theme": "Social Proof & FOMO",
+      "budget_usd": 750,
+      "channels": {
+        "telegram_ads": {
+          "budget": 400,
+          "copy": "50 агентов присоединились за день! 📈 Ты следующий?"
+        },
+        "tiktok_paid": {
+          "budget": 250,
+          "videos": 2,
+          "hook": "Вот как я рекрутировал 50 партнёров за 24 часа"
+        },
+        "youtube_shorts": {
+          "budget": 100,
+          "content": "Day 2 update - структура Galaxy объяснена"
+        }
+      },
+      "kpi": {
+        "leads_target": 300,
+        "signups_target": 100,
+        "roas": 2.0
+      }
+    },
+    {
+      "day": 3,
+      "theme": "Testimonials & Results",
+      "budget_usd": 1000,
+      "channels": {
+        "telegram_ads": {
+          "budget": 500,
+          "copy": "Мой первый партнёр уже заработал $50. Вот его история..."
+        },
+        "reels_paid": {
+          "budget": 300,
+          "videos": 3,
+          "content": "Day 3 earnings reveal"
+        },
+        "google_search": {
+          "budget": 200,
+          "keywords": [
+            "Galaxy MLM",
+            "earn money online",
+            "affiliate program"
+          ]
+        }
+      },
+      "kpi": {
+        "leads_target": 500,
+        "signups_target": 150
+      }
+    },
+    {
+      "day": 4,
+      "theme": "Viral Content",
+      "budget_usd": 1200,
+      "channels": {
+        "tiktok_paid": {
+          "budget": 600,
+          "videos": 5,
+          "viral_hooks": [
+            "Watch me earn $1000 in 4 days from Galaxy",
+            "This MLM pays DAILY (proof included)",
+            "I recruited 200 people. Here's how..."
+          ]
+        },
+        "instagram_reels_paid": {
+          "budget": 400,
+          "content": "Day 4 progress - exponential growth"
+        },
+        "telegram_organic": {
+          "budget": 200,
+          "posts": 8
+        }
+      },
+      "kpi": {
+        "leads_target": 800,
+        "engagement_rate": 0.08
+      }
+    },
+    {
+      "day": 5,
+      "theme": "Scarcity & Deadline",
+      "budget_usd": 1500,
+      "channels": {
+        "telegram_ads": {
+          "budget": 600,
+          "copy": "LAST SPOTS AVAILABLE! Only 50 seats left for Direct Line (Day 5)"
+        },
+        "tiktok_paid": {
+          "budget": 500,
+          "videos": 6,
+          "hook": "This opportunity expires in 12 days. Don't miss out."
+        },
+        "sms_list": {
+          "budget": 400,
+          "message": "Day 5: Limited spots for Galaxy partners. Apply now: [link]"
+        }
+      },
+      "kpi": {
+        "leads_target": 1200,
+        "conversion_rate": 0.15
+      }
+    },
+    {
+      "day": 6,
+      "theme": "Level 2 Agents Promotion",
+      "budget_usd": 1800,
+      "channels": {
+        "telegram_ads": {
+          "budget": 800,
+          "copy": "My Level 2 agents now make $500/day. You could be next."
+        },
+        "facebook_ads": {
+          "budget": 600,
+          "audience": "Entrepreneurs, 25-50 years old"
+        },
+        "youtube_ads": {
+          "budget": 400,
+          "content": "Day 6: How to reach Level 2 Status"
+        }
+      },
+      "kpi": {
+        "leads_target": 1500,
+        "roi": 2.5
+      }
+    },
+    {
+      "day": 7,
+      "theme": "One Week Milestone",
+      "budget_usd": 2000,
+      "channels": {
+        "all_platforms": {
+          "budget": 2000,
+          "message": "ONE WEEK IN AND I HIT $100K NETWORK VALUE! 🎉"
+        },
+        "press_release": {
+          "distribution": "Business news sites",
+          "headline": "New Galaxy MLM Program Hits $100K Revenue Mark in Week One"
+        }
+      },
+      "kpi": {
+        "leads_target": 2000,
+        "cumulative_agents": 2000
+      }
+    },
+    {
+      "day": 8,
+      "theme": "Partner Success Stories",
+      "budget_usd": 1600,
+      "channels": {
+        "case_study_videos": {
+          "budget": 700,
+          "videos": 3,
+          "stories": [
+            "From Zero to $500/day",
+            "How I Recruited 200 People",
+            "My Level 5 Income Breakdown"
+          ]
+        },
+        "telegram_ads": {
+          "budget": 500,
+          "copy": "Meet the partners who hit $1000 in first week"
+        },
+        "podcast_ads": {
+          "budget": 400,
+          "shows": [
+            "Entrepreneur Daily",
+            "Side Hustle Secrets"
+          ]
+        }
+      },
+      "kpi": {
+        "leads_target": 1800,
+        "social_shares": 500
+      }
+    },
+    {
+      "day": 9,
+      "theme": "Double Down - Mid-Campaign Push",
+      "budget_usd": 2500,
+      "channels": {
+        "tiktok_paid": {
+          "budget": 1200,
+          "videos": 10,
+          "content": "Day 9 update - 4000+ partners already"
+        },
+        "google_ads": {
+          "budget": 800,
+          "keywords": [
+            "Galaxy",
+            "MLM",
+            "Affiliate",
+            "Make Money Online"
+          ]
+        },
+        "influencer_partnerships": {
+          "budget": 500,
+          "micro_influencers": 5,
+          "reach": 500000
+        }
+      },
+      "kpi": {
+        "leads_target": 2500,
+        "cpc": 1
+      }
+    },
+    {
+      "day": 10,
+      "theme": "Webinar & Education",
+      "budget_usd": 1200,
+      "channels": {
+        "zoom_webinar": {
+          "budget": 400,
+          "topic": "Galaxy System Explained: From $0 to $10K/Week",
+          "seats": 1000
+        },
+        "telegram_ads": {
+          "budget": 500,
+          "copy": "LIVE WEBINAR TODAY: How to 10x Your Income"
+        },
+        "email_blast": {
+          "budget": 300,
+          "list": 50000,
+          "subject": "Don't Miss: Galaxy Mastermind Webinar (Tonight)"
+        }
+      },
+      "kpi": {
+        "webinar_attendees": 500,
+        "conversion_rate": 0.2
+      }
+    },
+    {
+      "day": 11,
+      "theme": "Controversy & Discussion",
+      "budget_usd": 1400,
+      "channels": {
+        "reddit_ads": {
+          "budget": 600,
+          "subreddits": [
+            "r/Entrepreneur",
+            "r/SideHustle"
+          ],
+          "copy": "I made $50K in 11 days with Galaxy. Ask me anything."
+        },
+        "twitter_ads": {
+          "budget": 500,
+          "tweets": 20,
+          "hashtags": [
+            "#MLM",
+            "#SideHustle",
+            "#PassiveIncome"
+          ]
+        },
+        "forum_marketing": {
+          "budget": 300
+        }
+      },
+      "kpi": {
+        "engagement": 2000,
+        "discussion_posts": 500
+      }
+    },
+    {
+      "day": 12,
+      "theme": "Recruitment Accelerator",
+      "budget_usd": 2200,
+      "channels": {
+        "sms_campaigns": {
+          "budget": 800,
+          "list": 100000,
+          "message": "Last 5 days! Lock in your Galaxy spot before it closes."
+        },
+        "retargeting_ads": {
+          "budget": 800,
+          "audience": "Website visitors in last 30 days"
+        },
+        "partner_bonuses": {
+          "budget": 600,
+          "incentive": "\\$10 per new recruit"
+        }
+      },
+      "kpi": {
+        "leads_target": 3000,
+        "viral_coefficient": 1.5
+      }
+    },
+    {
+      "day": 13,
+      "theme": "Final Week Energy",
+      "budget_usd": 2000,
+      "channels": {
+        "all_organic": {
+          "budget": 500,
+          "posts": 30,
+          "message": "72 HOURS LEFT! Day 13 earnings: \\$250K total network!"
+        },
+        "paid_amplification": {
+          "budget": 1500,
+          "boost_organic": true
+        }
+      },
+      "kpi": {
+        "cumulative_agents": 6000,
+        "organic_reach": 1000000
+      }
+    },
+    {
+      "day": 14,
+      "theme": "Countdown - 3 Days Left",
+      "budget_usd": 2800,
+      "channels": {
+        "all_channels": {
+          "budget": 2800,
+          "message": "60 HOURS! Join 6000+ partners. \\$500K NETWORK VALUE.",
+          "urgency": "extreme"
+        },
+        "push_notifications": {
+          "send_time": "9am local time",
+          "frequency": "3x per day"
+        }
+      },
+      "kpi": {
+        "leads_target": 4000,
+        "conversion_peak": 0.25
+      }
+    },
+    {
+      "day": 15,
+      "theme": "Climax - 48 Hours",
+      "budget_usd": 3000,
+      "channels": {
+        "emergency_broadcasts": {
+          "budget": 3000,
+          "all_platforms": true,
+          "message": "LAST 2 DAYS! 7000+ partners. Join now or regret it."
+        }
+      },
+      "kpi": {
+        "leads_target": 5000,
+        "signups_target": 1200
+      }
+    },
+    {
+      "day": 16,
+      "theme": "Final Push - 24 Hours",
+      "budget_usd": 3500,
+      "channels": {
+        "critical_alerts": {
+          "budget": 3500,
+          "frequency": "every hour",
+          "message": "MIDNIGHT DEADLINE! Last chance for Galaxy."
+        }
+      },
+      "kpi": {
+        "final_rush": 3000,
+        "expected_outcome": "8000+ partners"
+      }
+    },
+    {
+      "day": 17,
+      "theme": "Million Dollar Celebration",
+      "budget_usd": 2000,
+      "channels": {
+        "celebration": {
+          "budget": 2000,
+          "message": "WE DID IT! $1M IN 17 DAYS! 🎉",
+          "all_platforms": true
+        },
+        "victory_lap": {
+          "press_release": "Galaxy MLM Hits $1 Million in First 17 Days",
+          "media_coverage": true
+        }
+      },
+      "kpi": {
+        "final_count": 8500,
+        "total_revenue": 1000000,
+        "success": "ACHIEVED"
+      }
+    }
+  ],
+  "total_budget": 26150,
+  "cpa": "\\$3 (\\$26150 / 8500 agents)",
+  "roi": "38:1 (\\$1M revenue / \\$26K spend)",
+  "utm_structure": {
+    "source": "galaxy_mlm",
+    "medium": "paid_social|organic|email|sms",
+    "campaign": "first_million_17d",
+    "content": "day_[1-17]_[channel]"
+  }
+}

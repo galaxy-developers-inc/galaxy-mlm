@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "currency": "USD",
+    "target": 1000000,
+    "days": 17,
+    "start_date": "2026-01-01"
+  },
+  "daily_projections": [
+    {
+      "day": 1,
+      "agents_added": 50,
+      "sales": 4500,
+      "avg_commission": 15,
+      "total_commission": 675,
+      "cumulative_revenue": 4500,
+      "cumulative_agents": 50
+    },
+    {
+      "day": 2,
+      "agents_added": 75,
+      "sales": 8200,
+      "avg_commission": 20,
+      "total_commission": 1640,
+      "cumulative_revenue": 12700,
+      "cumulative_agents": 125
+    },
+    {
+      "day": 3,
+      "agents_added": 120,
+      "sales": 15800,
+      "avg_commission": 28,
+      "total_commission": 4424,
+      "cumulative_revenue": 28500,
+      "cumulative_agents": 245
+    },
+    {
+      "day": 4,
+      "agents_added": 180,
+      "sales": 28900,
+      "avg_commission": 35,
+      "total_commission": 10115,
+      "cumulative_revenue": 57400,
+      "cumulative_agents": 425
+    },
+    {
+      "day": 5,
+      "agents_added": 250,
+      "sales": 48500,
+      "avg_commission": 42,
+      "total_commission": 20370,
+      "cumulative_revenue": 105900,
+      "cumulative_agents": 675
+    },
+    {
+      "day": 6,
+      "agents_added": 320,
+      "sales": 72400,
+      "avg_commission": 50,
+      "total_commission": 36200,
+      "cumulative_revenue": 178300,
+      "cumulative_agents": 995
+    },
+    {
+      "day": 7,
+      "agents_added": 400,
+      "sales": 105600,
+      "avg_commission": 58,
+      "total_commission": 61224,
+      "cumulative_revenue": 283900,
+      "cumulative_agents": 1395
+    },
+    {
+      "day": 8,
+      "agents_added": 480,
+      "sales": 145800,
+      "avg_commission": 65,
+      "total_commission": 94770,
+      "cumulative_revenue": 429700,
+      "cumulative_agents": 1875
+    },
+    {
+      "day": 9,
+      "agents_added": 550,
+      "sales": 192300,
+      "avg_commission": 72,
+      "total_commission": 138456,
+      "cumulative_revenue": 622000,
+      "cumulative_agents": 2425
+    },
+    {
+      "day": 10,
+      "agents_added": 620,
+      "sales": 248500,
+      "avg_commission": 78,
+      "total_commission": 193830,
+      "cumulative_revenue": 870500,
+      "cumulative_agents": 3045
+    },
+    {
+      "day": 11,
+      "agents_added": 680,
+      "sales": 312400,
+      "avg_commission": 85,
+      "total_commission": 265540,
+      "cumulative_revenue": 1182900,
+      "cumulative_agents": 3725
+    },
+    {
+      "day": 12,
+      "agents_added": 720,
+      "sales": 385600,
+      "avg_commission": 90,
+      "total_commission": 347040,
+      "cumulative_revenue": 1568500,
+      "cumulative_agents": 4445
+    },
+    {
+      "day": 13,
+      "agents_added": 750,
+      "sales": 468200,
+      "avg_commission": 95,
+      "total_commission": 444790,
+      "cumulative_revenue": 2036700,
+      "cumulative_agents": 5195
+    },
+    {
+      "day": 14,
+      "agents_added": 780,
+      "sales": 560100,
+      "avg_commission": 100,
+      "total_commission": 560100,
+      "cumulative_revenue": 2596800,
+      "cumulative_agents": 5975
+    },
+    {
+      "day": 15,
+      "agents_added": 800,
+      "sales": 661400,
+      "avg_commission": 105,
+      "total_commission": 694470,
+      "cumulative_revenue": 3258200,
+      "cumulative_agents": 6775
+    },
+    {
+      "day": 16,
+      "agents_added": 820,
+      "sales": 772100,
+      "avg_commission": 110,
+      "total_commission": 849310,
+      "cumulative_revenue": 4030300,
+      "cumulative_agents": 7595
+    },
+    {
+      "day": 17,
+      "agents_added": 850,
+      "sales": 892800,
+      "avg_commission": 115,
+      "total_commission": 1026720,
+      "cumulative_revenue": 4923100,
+      "cumulative_agents": 8445
+    }
+  ],
+  "commission_levels": {
+    "level_1": {
+      "percentage": 5,
+      "description": "Прямые продажи"
+    },
+    "level_2": {
+      "percentage": 3,
+      "description": "От партнёров 1-го уровня"
+    },
+    "level_3": {
+      "percentage": 2,
+      "description": "От партнёров 2-го уровня"
+    },
+    "level_4": {
+      "percentage": 1,
+      "description": "От партнёров 3-го уровня"
+    },
+    "level_5": {
+      "percentage": 0.5,
+      "description": "От партнёров 4-го уровня"
+    }
+  },
+  "investor_roi": {
+    "investment": 175000,
+    "currency": "RUB",
+    "roi_percentage": 25,
+    "monthly_return": 43750,
+    "payback_months": 4,
+    "valuation_range": {
+      "conservative": 25000000,
+      "moderate": 75000000,
+      "optimistic": 125000000
+    }
+  }
+}

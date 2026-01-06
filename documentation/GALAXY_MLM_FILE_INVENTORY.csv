@@ -1,0 +1,29 @@
+Task #,Component,File Path,File Type,Status,Ready For,Size Est.,Dependencies
+1,UI System,ui-system/tailwind.config.ts,TypeScript,✅ READY,Any React/Next.js,2KB,tailwindcss
+1,UI System,ui-system/theme.ts,TypeScript,✅ READY,Styling reference,3KB,None
+1,UI System,ui-system/components/Button.tsx,React TSX,✅ READY,Component library,2.5KB,React
+1,UI System,ui-system/components/Card.tsx,React TSX,✅ READY,Component library,2.8KB,React
+1,UI System,ui-system/DarkModeToggle.tsx,React TSX,✅ READY,Dark mode feature,2.1KB,"React, lucide-react"
+1,UI System,ui-system/example-page.tsx,React TSX,✅ READY,Reference example,3.5KB,"Recharts, React"
+2,Finance,finance/financial_model_17_days.json,JSON,✅ READY,Dashboard embed,8KB,None
+2,Finance,finance/investor_deck.md,Markdown,🔄 TODO,Investor pitch,5KB,None
+3,LMS,lms/lms_17_modules.json,JSON,✅ READY,Video platform,45KB,None
+3,LMS,lms/scripts/export_to_csv.js,JavaScript,✅ READY,Data export,2KB,Node.js
+4,Mini App,mini-app/index.html,HTML/CSS/JS,✅ READY,GitHub Pages,25KB,Telegram WebApp SDK
+4,Mini App,mini-app/README.md,Markdown,✅ READY,Instructions,2KB,None
+5,Smart Contract,smart-contracts/galaxy_jetton.fc,FunC,✅ READY,TON testnet,8KB,TON SDK
+5,Smart Contract,smart-contracts/wrappers/GalaxyToken.ts,TypeScript,✅ READY,JS integration,3KB,@ton/core
+5,Smart Contract,smart-contracts/tests/GalaxyToken.spec.ts,TypeScript,✅ READY,Testing,4KB,"Jest, @ton/core"
+6,Marketing,marketing/marketing_plan_17_days.json,JSON,✅ READY,Campaign manager,32KB,None
+6,Marketing,marketing/templates/email_1.html,HTML,🔄 TODO,Email sending,3KB,None
+6,Marketing,marketing/templates/social_post_1.txt,TXT,🔄 TODO,Social media,1KB,None
+7,Portal,partner-portal/app/page.tsx,React TSX,✅ READY,Production,4KB,"Next.js, React"
+7,Portal,partner-portal/app/dashboard.tsx,React TSX,✅ READY,Production,5KB,Recharts
+7,Portal,partner-portal/app/downline-tree.tsx,React TSX,✅ READY,Production,3KB,React
+7,Portal,partner-portal/api/dashboard/route.ts,TypeScript,✅ READY,Backend,2KB,Next.js
+7,Portal,partner-portal/next.config.js,JavaScript,✅ READY,Config,1KB,Next.js
+7,Portal,partner-portal/tsconfig.json,JSON,✅ READY,Config,1KB,TypeScript
+DOC,Documentation,README.md,Markdown,✅ READY,GitHub,8KB,None
+DOC,Documentation,.env.example,Text,✅ READY,Config,2KB,None
+DOC,Documentation,package.json,JSON,✅ READY,NPM,3KB,None
+DOC,Documentation,DEPLOYMENT_CHECKLIST.md,Markdown,✅ READY,DevOps,5KB,None

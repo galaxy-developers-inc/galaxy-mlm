@@ -1,0 +1,51 @@
+{
+  "name": "galaxy-mlm-platform",
+  "version": "1.0.0",
+  "description": "Complete Galaxy MLM Platform - Partner Portal, Mini App, LMS, Smart Contracts",
+  "private": true,
+  "scripts": {
+    "dev": "cd partner-portal && npm run dev",
+    "build": "cd partner-portal && npm run build",
+    "start": "cd partner-portal && npm start",
+    "test": "cd partner-portal && npm test && cd ../smart-contracts && npm test",
+    "lint": "cd partner-portal && npm run lint",
+    "build:contracts": "cd smart-contracts && npx blueprint build GalaxyToken",
+    "test:contracts": "cd smart-contracts && npm test",
+    "deploy:testnet": "cd smart-contracts && npx blueprint deploy --network testnet",
+    "deploy:mainnet": "cd smart-contracts && npx blueprint deploy --network mainnet",
+    "export:lms": "cd lms && node scripts/export_to_csv.js",
+    "setup": "npm install && cd partner-portal && npm install && cd ../smart-contracts && npm install"
+  },
+  "workspaces": [
+    "partner-portal",
+    "smart-contracts"
+  ],
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/galaxy-mlm.git"
+  },
+  "keywords": [
+    "mlm",
+    "affiliate",
+    "network",
+    "next.js",
+    "ton",
+    "blockchain",
+    "telegram"
+  ],
+  "author": "Galaxy Team",
+  "license": "MIT"
+}

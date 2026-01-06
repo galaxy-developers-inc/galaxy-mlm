@@ -1,0 +1,24 @@
+{
+  "files": {
+    "page.tsx": "\ud83d\udd35 Main portal page with tab navigation (Dashboard, Downline, Commissions, Promo)",
+    "dashboard.tsx": "\ud83d\udcca Dashboard with real-time metrics and charts (Recharts)",
+    "downline-tree.tsx": "\ud83d\udc65 Recursive downline tree component with expandable nodes",
+    "commissions-table.tsx": "\ud83d\udcb0 Commission history table (Tanstack Table ready)",
+    "api/dashboard/route.ts": "\ud83d\udd0c API endpoint for backend integration"
+  },
+  "stack": [
+    "Next.js 14",
+    "React 18",
+    "Tailwind CSS",
+    "Recharts",
+    "TypeScript"
+  ],
+  "features": [
+    "Real-time metrics dashboard",
+    "Downline network visualization",
+    "Commission tracking",
+    "Promo library with downloads",
+    "Dark mode ready",
+    "Mobile responsive"
+  ]
+}

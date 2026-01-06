@@ -1,0 +1,123 @@
+{
+  "campaign_name": "Galaxy First Million - 17 Days",
+  "total_budget": 26150,
+  "target_agents": 8500,
+  "target_revenue": 1000000,
+  "cpa": 3.07,
+  "roi": 38.2,
+  "daily_summary": [
+    {
+      "day": 1,
+      "budget": 500,
+      "theme": "Awareness",
+      "expected_leads": 150
+    },
+    {
+      "day": 2,
+      "budget": 750,
+      "theme": "Social Proof",
+      "expected_leads": 300
+    },
+    {
+      "day": 3,
+      "budget": 1000,
+      "theme": "Testimonials",
+      "expected_leads": 500
+    },
+    {
+      "day": 4,
+      "budget": 1200,
+      "theme": "Viral Content",
+      "expected_leads": 800
+    },
+    {
+      "day": 5,
+      "budget": 1500,
+      "theme": "Scarcity",
+      "expected_leads": 1200
+    },
+    {
+      "day": 6,
+      "budget": 1800,
+      "theme": "Level 2 Agents",
+      "expected_leads": 1500
+    },
+    {
+      "day": 7,
+      "budget": 2000,
+      "theme": "1-Week Milestone",
+      "expected_leads": 2000
+    },
+    {
+      "day": 8,
+      "budget": 1600,
+      "theme": "Success Stories",
+      "expected_leads": 1800
+    },
+    {
+      "day": 9,
+      "budget": 2500,
+      "theme": "Mid-Campaign Push",
+      "expected_leads": 2500
+    },
+    {
+      "day": 10,
+      "budget": 1200,
+      "theme": "Webinar",
+      "expected_leads": 1200
+    },
+    {
+      "day": 11,
+      "budget": 1400,
+      "theme": "Discussion",
+      "expected_leads": 1400
+    },
+    {
+      "day": 12,
+      "budget": 2200,
+      "theme": "Recruitment",
+      "expected_leads": 3000
+    },
+    {
+      "day": 13,
+      "budget": 2000,
+      "theme": "Final Week",
+      "expected_leads": 2500
+    },
+    {
+      "day": 14,
+      "budget": 2800,
+      "theme": "3-Days Left",
+      "expected_leads": 4000
+    },
+    {
+      "day": 15,
+      "budget": 3000,
+      "theme": "48 Hours",
+      "expected_leads": 5000
+    },
+    {
+      "day": 16,
+      "budget": 3500,
+      "theme": "24 Hours",
+      "expected_leads": 3000
+    },
+    {
+      "day": 17,
+      "budget": 2000,
+      "theme": "Celebration",
+      "expected_leads": 2000
+    }
+  ],
+  "channels": [
+    "Telegram Ads",
+    "TikTok Paid",
+    "Instagram Reels",
+    "YouTube Ads",
+    "Google Ads",
+    "Email",
+    "SMS",
+    "Organic Posts"
+  ],
+  "utm_template": "utm_source=galaxy&utm_medium=paid&utm_campaign=first_million_17d&utm_content=day_XX_channel"
+}
